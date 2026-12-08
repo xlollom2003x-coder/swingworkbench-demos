@@ -19,7 +19,7 @@ Four Java Swing demos for desktop applications with dockable panels, movable too
 java -jar SwingWorkbench-Common-Demo.jar
 ```
 
-Move the two sliders in **Intervallo**, then open **Destinatari** to select or clear all three recipients. The Common demo JAR is obfuscated with ProGuard. The JAR includes the components used by this demo and an evaluation license in LICENSE.txt.
+Move the two sliders in **Intervallo**, then open **Destinatari** to select or clear all three recipients. The Common demo JAR is obfuscated with ProGuard. No license file is required to try the demo. If the optional license window appears, choose **Continua demo** to keep using it or **Carica licenza…** to load a signed license that includes Common. The JAR includes the components used by this demo and an evaluation license in LICENSE.txt.
 
 ## Docking
 ![Document tabs and docked panels sharing a workspace](media/docking.png)
