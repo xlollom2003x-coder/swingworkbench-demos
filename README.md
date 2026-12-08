@@ -11,6 +11,16 @@ Four Java Swing demos for desktop applications with dockable panels, movable too
 | 0:12 | Grids | The project tree expands to show its files and then collapses. |
 | 0:18 | Common | The recipients tab opens. All three names are selected, then cleared. |
 
+## Try Common on your desktop
+
+[Download the standalone Common demo](https://raw.githubusercontent.com/xlollom2003x-coder/swingworkbench-demos/main/SwingWorkbench-Common-Demo.jar). With Java 21 installed, run:
+
+```sh
+java -jar SwingWorkbench-Common-Demo.jar
+```
+
+Move the two sliders in **Intervallo**, then open **Destinatari** to select or clear all three recipients. The JAR includes the components used by this demo and an evaluation license in LICENSE.txt.
+
 ## Docking
 ![Document tabs and docked panels sharing a workspace](media/docking.png)
 
@@ -25,4 +35,5 @@ Four Java Swing demos for desktop applications with dockable panels, movable too
 
 ## Evaluation and rights
 
-For a private evaluation or commercial licensing enquiry, contact the repository owner. Copyright © 2026 Lorenzo Miragoli. All rights reserved. This showcase contains the walkthrough and screenshots.
+For a private evaluation or commercial licensing enquiry, contact the repository owner. Copyright © 2026 Lorenzo Miragoli. All rights reserved. The downloadable Common demo is available for evaluation.
+
