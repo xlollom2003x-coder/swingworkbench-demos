@@ -1,0 +1,28 @@
+# SwingWorkbench
+
+Four Java Swing demos for desktop applications with dockable panels, movable toolbars, tree tables, and selection controls. The demos run on Java 21. Their windows use the original Ponte library names and Italian interface labels.
+
+[Watch the 24-second walkthrough (MP4)](media/walkthrough.mp4)
+
+| Time | Demo | What happens in the recording |
+| --- | --- | --- |
+| 0:00 | Docking | A new document opens in the workspace, then the console is activated. |
+| 0:06 | Actions | A toolbar is hidden and shown again. The event log tracks the changes. |
+| 0:12 | Grids | The project tree expands to show its files and then collapses. |
+| 0:18 | Common | The recipients tab opens. All three names are selected, then cleared. |
+
+## Docking
+![Document tabs and docked panels sharing a workspace](media/docking.png)
+
+## Actions
+![Toolbar controls and their event log](media/actions.png)
+
+## Grids
+![Expanded project hierarchy in a tree table](media/grids.png)
+
+## Common
+![Three checked recipients in a selection list](media/common.png)
+
+## Evaluation and rights
+
+For a private evaluation or commercial licensing enquiry, contact the repository owner. Copyright © 2026 Lorenzo Miragoli. All rights reserved. This showcase contains the walkthrough and screenshots.
