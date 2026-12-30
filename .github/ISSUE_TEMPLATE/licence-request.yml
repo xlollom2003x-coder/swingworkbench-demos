@@ -1,0 +1,50 @@
+name: Licence request
+description: Ask for a private evaluation or a commercial licence
+title: "Licence request: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This form is public. For anything confidential (company details, prices, contracts), write to xlollom2003x@gmail.com instead.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What do you need?
+      options:
+        - Private evaluation
+        - Commercial licence
+        - A question before deciding
+    validations:
+      required: true
+  - type: checkboxes
+    id: libraries
+    attributes:
+      label: Libraries
+      options:
+        - label: Docking
+        - label: Actions
+        - label: Grids
+        - label: DataGrids
+        - label: Pivot
+        - label: Charts
+        - label: Gantt
+        - label: Dashboard
+        - label: Editor
+        - label: Diff
+        - label: Desktop
+        - label: Components
+        - label: Dialogs
+        - label: Shortcuts
+        - label: Common
+        - label: Icons
+        - label: Feed Reader
+  - type: input
+    id: java
+    attributes:
+      label: Java version and operating system
+      placeholder: Java 17, Windows 11
+  - type: textarea
+    id: notes
+    attributes:
+      label: What are you building?
+      description: No confidential information, please. This page is public.
