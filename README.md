@@ -167,4 +167,6 @@ The libraries are commercial software. Using them in your application requires a
 
 Issues are public. Use email for company details, prices and contracts.
 
+Looking for finished programs instead? See the [desktop programs for Windows](https://github.com/xlollom2003x-coder/desktop-apps).
+
 Copyright © 2026 Lorenzo Miragoli. All rights reserved. The images and the walkthrough are published for presentation only. The downloadable Common demo is available for evaluation under the terms in its `LICENSE.txt`.
